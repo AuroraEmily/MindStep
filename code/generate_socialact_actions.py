@@ -69,6 +69,7 @@ def call_model(client, model_name, input_text, max_retries=3, retry_delay=5):
                     temperature=0,
                     extra_body={"enable_thinking": False},
                     stream=False,
+                    max_tokens=8024
 
                 )
             else:
